@@ -3,9 +3,20 @@
   "displayName": "GasBench",
   "version": "0.1.0",
   "description": "Use GasBench, the study-held-out benchmark for syngas prediction: answer questions about its data, test a model the honest way, check score cards and check whether new runs lie inside the training range.",
-  "author": { "name": "Joseph Amponsah" },
+  "author": {
+    "name": "Joseph Amponsah"
+  },
   "homepage": "https://github.com/joeampon/gasbench-claude-plugin",
   "repository": "https://github.com/joeampon/gasbench-claude-plugin",
+  "documentationUrl": "https://github.com/joeampon/gasbench#readme",
+  "supportUrl": "https://github.com/joeampon/gasbench-claude-plugin/issues",
+  "privacyPolicyUrl": "https://github.com/joeampon/gasbench-claude-plugin/blob/main/PRIVACY.md",
   "license": "MIT",
-  "keywords": ["gasification", "syngas", "benchmark", "machine-learning", "biomass"]
+  "keywords": [
+    "gasification",
+    "syngas",
+    "benchmark",
+    "machine-learning",
+    "biomass"
+  ]
 }
