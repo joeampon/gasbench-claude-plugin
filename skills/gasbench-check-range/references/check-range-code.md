@@ -1,12 +1,10 @@
-"""Say which rows of a CSV of GasBench inputs lie outside the 336 core runs.
+# Range check code
 
-    python check_range.py inputs.csv
+Save the code below as `check_gasbench_range.py` in the user's folder and run it with the user's Python, passing the CSV of inputs as the only argument.
 
-Uses gasbench.check_range when the installed GasBench has it, and the same rule
-otherwise: a numeric input is outside when it is below the lowest or above the
-highest value in the core runs; a category level is outside when the core runs never
-have it. Blank inputs are listed as missing, and a blank catalyst means no catalyst.
-"""
+It uses `gasbench.check_range` when the installed GasBench has it, and the same rule otherwise: a numeric input is outside when it is below the lowest or above the highest value in the 336 core runs; a category level is outside when the core runs never have it. Blank inputs are listed as missing, and a blank catalyst means no catalyst.
+
+```python
 import sys
 
 import pandas as pd
@@ -72,3 +70,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+```

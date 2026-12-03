@@ -43,7 +43,7 @@ Python 3.10 or newer with GasBench installed (`pip install gasbench`). The skill
 
 ## What this plugin runs and sends
 
-The plugin adds instructions for Claude and two small readable Python scripts (`skills/gasbench-check-range/scripts/check_range.py` and `skills/gasbench-evaluate/scripts/compare_cards.py`). When a skill is used, Claude runs Python with the user's own installed GasBench package, on the user's own data and score card files. If GasBench is not installed, Claude asks before running `python -m pip install gasbench`, which downloads the package from PyPI. The plugin sends no data anywhere, contacts no server of its own, stores nothing, and needs no account, key or password.
+The plugin contains only instructions for Claude, written in Markdown. Two of them hold short readable Python code that Claude saves in the user's folder and runs when needed. When a skill is used, Claude runs Python with the user's own installed GasBench package, on the user's own data and score card files. If GasBench is not installed, Claude asks before running `python -m pip install gasbench`, which downloads the package from PyPI. The plugin sends no data anywhere, contacts no server of its own, stores nothing, and needs no account, key or password.
 
 ## Licence
 

@@ -37,7 +37,7 @@ ref.save("random_forest_loso.json")
 ```
 
 - Use the baseline with the same feature set. `ridge` is quick; `random_forest` takes under a minute; tell the user when a run will take longer.
-- Then run `python <this skill's base directory>/scripts/compare_cards.py my_model_loso.json random_forest_loso.json` for the paired difference and its verdict.
+- Then read `references/compare-cards-code.md` (relative to this skill's base directory), save its code as `compare_gasbench_cards.py` in the user's folder, and run it with the user's Python on `my_model_loso.json` and `random_forest_loso.json` for the paired difference and its verdict.
 
 ## 4. Report
 

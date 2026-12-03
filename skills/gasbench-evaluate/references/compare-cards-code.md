@@ -1,11 +1,10 @@
-"""Paired comparison of two GasBench score cards made on the same split.
+# Paired comparison code
 
-    python compare_cards.py card_a.json card_b.json
+Save the code below as `compare_gasbench_cards.py` in the user's folder and run it with the user's Python, passing two score card files made on the same split.
 
-Prints each card's mean skill with its interval and the difference a - b with its
-paired 95 % interval (studies resampled together). GasBench's reporting rule 6: call
-one model better only if this interval excludes zero.
-"""
+It prints each card's mean skill with its interval and the difference between the first and the second with its paired 95 % interval (studies resampled together). Under GasBench's reporting rule 6, one model is better only if this interval excludes zero.
+
+```python
 import sys
 
 import gasbench as gb
@@ -35,3 +34,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+```
