@@ -41,6 +41,10 @@ To get a newer version later: `claude plugin update gasbench@gasbench-joeampon`.
 
 Python 3.10 or newer with GasBench installed (`pip install gasbench`). The skills run the user's own Python; no account or server is needed.
 
+## What this plugin runs and sends
+
+The plugin adds instructions for Claude and two small readable Python scripts (`skills/gasbench-check-range/scripts/check_range.py` and `skills/gasbench-evaluate/scripts/compare_cards.py`). When a skill is used, Claude runs Python with the user's own installed GasBench package, on the user's own data and score card files. If GasBench is not installed, Claude asks before running `python -m pip install gasbench`, which downloads the package from PyPI. The plugin sends no data anywhere, contacts no server of its own, stores nothing, and needs no account, key or password.
+
 ## Licence
 
 MIT.
