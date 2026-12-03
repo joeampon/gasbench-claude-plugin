@@ -11,7 +11,18 @@ Helps Claude work with [GasBench](https://github.com/joeampon/gasbench), the ben
 
 ## Install
 
-In Claude Code, type this inside a session:
+### Claude desktop app or claude.ai
+
+1. Open **Customize**, then **Plugins**.
+2. Click **Add**, then **Add marketplace**.
+3. Type `joeampon/gasbench-claude-plugin` and confirm.
+4. Find **GasBench** in the list and click **Add**.
+
+The plugin is then saved to your account, so it also works in Cowork and in Claude Code signed in to the same account. To use it, ask about GasBench in a chat, or type `/` and pick a GasBench skill.
+
+### Claude Code
+
+Type this inside a session:
 
 ```
 /plugin install gasbench --marketplace joeampon/gasbench-claude-plugin
