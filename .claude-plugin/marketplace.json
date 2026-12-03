@@ -1,0 +1,14 @@
+{
+  "name": "gasbench-joeampon",
+  "owner": {
+    "name": "Joseph Amponsah"
+  },
+  "description": "GasBench tools for Claude: the study-held-out benchmark for syngas prediction from gasification studies.",
+  "plugins": [
+    {
+      "name": "gasbench",
+      "source": "./",
+      "description": "Work with GasBench, the study-held-out benchmark for syngas prediction."
+    }
+  ]
+}
